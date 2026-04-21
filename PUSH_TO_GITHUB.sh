@@ -1,0 +1,26 @@
+#!/bin/bash
+
+# 🚀 Simple GitHub Push Script
+
+echo "📤 Uploading E-Commerce Project to GitHub..."
+echo ""
+echo "🔹 Step 1: Replace YOUR-USERNAME with your actual GitHub username"
+echo "🔹 Replace YOUR-EMAIL with your GitHub email"
+echo ""
+echo "Then run these commands:"
+echo ""
+echo "================================================"
+echo "cd ~/Desktop"
+echo ""
+echo "# Replace YOUR-USERNAME below:"
+echo "git remote add origin https://github.com/YOUR-USERNAME/ecommerce-mern-stack.git"
+echo ""
+echo "git branch -M main"
+echo "git push -u origin main"
+echo "================================================"
+echo ""
+echo "When asked for password, use your Personal Access Token"
+echo "Get token from: https://github.com/settings/tokens"
+echo ""
+echo "✅ After push, your project will be at:"
+echo "https://github.com/YOUR-USERNAME/ecommerce-mern-stack"
